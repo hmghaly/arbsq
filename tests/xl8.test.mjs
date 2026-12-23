@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { segmentText, exportTranslation, cellId, sampleResources, exportFilename, split_text, normalize_text_items } from '../site/assets/js/xl8-text.js';
-import { createProject, projectStore, STORAGE_KEY, normalize_project, upload_project, load_project, list_projects } from '../site/assets/js/xl8-projects.js';
+import { segmentText, exportTranslation, cellId, sampleResources, exportFilename, split_text, normalize_text_items } from '../assets/js/xl8-text.js';
+import { createProject, projectStore, STORAGE_KEY, normalize_project, upload_project, load_project, list_projects } from '../assets/js/xl8-projects.js';
 
 function memoryStorage() {
     const values = new Map();
