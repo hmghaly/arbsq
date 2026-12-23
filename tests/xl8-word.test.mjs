@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { File } from 'node:buffer';
-import { read_word_file } from '../site/assets/js/xl8-word.js';
-import { split_text } from '../site/assets/js/xl8-text.js';
-import { createProject, normalize_project, upload_project, load_project } from '../site/assets/js/xl8-projects.js';
+import { read_word_file } from '../assets/js/xl8-word.js';
+import { split_text } from '../assets/js/xl8-text.js';
+import { createProject, normalize_project, upload_project, load_project } from '../assets/js/xl8-projects.js';
 
 const require = createRequire(import.meta.url);
-const mammoth = require('../site/assets/vendor/mammoth-1.13.0/mammoth.browser.min.js');
+const mammoth = require('../assets/vendor/mammoth-1.13.0/mammoth.browser.min.js');
 const bytes = await readFile(new URL('./fixtures/xl8-word.docx', import.meta.url));
 const word = new File([bytes], 'Report.DOCX');
 const expected = 'First paragraph. Second sentence.\n\nمرحبا بالعالم.\n\nFirst line\nSecond line\n\nName\n\nValue\n\n<b>Literal text</b>\n\n42\n\n';

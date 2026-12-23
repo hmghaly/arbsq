@@ -1,3 +1,0 @@
-# Publish only the front end; nothing outside site/ is public
-[build]
-  publish = "site"
